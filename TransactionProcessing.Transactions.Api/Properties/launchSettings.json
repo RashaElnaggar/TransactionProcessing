@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "TransactionProcessing.Transactions.Api": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:37996;http://localhost:37997"
+    }
+  }
+}
